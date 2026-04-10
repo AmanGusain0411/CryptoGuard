@@ -1,0 +1,26 @@
+# CryptoGuard backend dependencies
+# Install with: pip install -r requirements.txt
+
+# Web framework & ASGI server
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20     # required for FastAPI multipart/form-data uploads
+starlette==0.46.2             # pinned to match FastAPI 0.115.x
+
+# Encryption
+pycryptodome==3.21.0
+
+# AI / ML
+numpy==2.2.4
+scikit-learn==1.6.1
+joblib==1.4.2
+
+# Utilities (transitively needed; pinned for reproducibility)
+anyio==4.9.0
+httptools==0.6.4
+watchfiles==1.0.4
+websockets==15.0.1
+click==8.1.8
+h11==0.14.0
+httpcore==1.0.7
+sniffio==1.3.1
